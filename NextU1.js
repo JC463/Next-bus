@@ -3,8 +3,8 @@
 // ============================================================
 
 // TransportAPI credentials
-const APP_ID = "bc260514";
-const APP_KEY = "08138eda537b605fd6ce124174644e43";
+const APP_ID = Keychain.get("TRANSPORT_API_ID");
+const APP_KEY = Keychain.get("TRANSPORT_API_KEY");
 
 // Bus stop ATCO code
 const STOP_CODE = "0180BAA01356";
