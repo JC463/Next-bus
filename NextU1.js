@@ -235,17 +235,6 @@ function generateResponse(buses, stopName) {
 
     }
 
-    // Indicate whether the information is live
-    if (nextBus.live) {
-
-        response += " This is a live prediction.";
-
-    } else {
-
-        response += " This is based on the scheduled timetable, not a live prediction.";
-
-    }
-
     // Include subsequent buses
     if (buses.length > 1) {
 
